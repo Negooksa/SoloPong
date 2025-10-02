@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solo Pong !</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="titre">
+        <p>Solo Pong</p>
+    </div>
+    <div id="desc">
+        <p><label id="msg">Faîtes rebondir la balle le plus longtemps possible ! (flèches pour PC, boutons pour Mobile)</label></p>
+    </div>
+    <div class="container">
+        <canvas id="pong" width="400" height="550"
+            aria-label="Jeu de Pong en solo. Renvoyez la balle avec la raquette que vous pouvez déplacer avec les flèches gauche ou droite (PC) ou avec les boutons (Mobile).">
+            Votre navigateur ne supporte pas Canvas. womp womp.
+        </canvas>
+    </div>
+    <div class="container">
+        <button type="button" id="start-reset">Nouvelle Partie</button>
+    </div>
+    <div class="container">
+        <p>Score : <label id="score">0</label> s</p>
+    </div>
+    <div class="container">
+        <button type="button" class="movement" id="gauche">←</button>
+        <button type="button" class="movement" id="droite">→</button>
+    </div>
+</body>
+</html>
